@@ -1,6 +1,6 @@
 im are building a **pure logical weapon**: the airtight symmetry of Algebra, the deductive chains of Euclidean Geometry, and the formal grammar of Discrete Logic. This is the "Philosophy Major meets Software Engineer" track—maximum analytical reasoning per unit of time.
 
-Here is 8-week battle plan. It requires **2 hours daily**, 6 days a week (Sundays off for consolidation). Treat each week as a closed loop: Learn → Apply → Prove → Move on.
+Here is 8-week battle plan. It requires **2 hours daily**, 6 days a week (Sundays off for consolidation). Treat each week as a closed loop: Learn → Apply → Prove → Move on. test
 
 ---
 

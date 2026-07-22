@@ -34,7 +34,7 @@
 
 ---
 
-![](../../Pasted%20image%2020260420015052.png)
+![](../attachments/Pasted%20image%2020260420015052.png)
 
 ---
 
@@ -230,7 +230,7 @@ When data leaves your "Home" (Network), it needs a bodyguard.
 3. **Physical Level:**
    * **Protected Cabling:** Using metal conduits for ethernet cables so hackers can't physically "tap" the wire to steal data.
 
-![](../../Pasted%20image%2020260420035709.png)
+![](../attachments/Pasted%20image%2020260420035709.png)
 
 ---
 
@@ -288,9 +288,9 @@ When a security device (like a firewall or IPS) or a physical lock fails, it mus
 | **Priority** | Availability & Safety  | Security & Protection |
 | **Access**   | Data continues to flow | Data is blocked       |
 | **Risk**     | Security breach        | System downtime       |
-![](../../Pasted%20image%2020260422000208.png)
+![](../attachments/Pasted%20image%2020260422000208.png)
 
-![](../../Pasted%20image%2020260422000317.png)
+![](../attachments/Pasted%20image%2020260422000317.png)
 
 ---
 
@@ -353,9 +353,9 @@ An **Open Proxy** is a third-party proxy server that is accessible to any intern
 | **Who it protects** | The Client (User)             | The Server                |
 | **Location**        | Internal Network Edge         | In front of Web Servers   |
 | **Main Goal**       | Anonymity / Content Filtering | Load Balancing / Security |
-![](../../Pasted%20image%2020260422000810.png)
+![](../attachments/Pasted%20image%2020260422000810.png)
 
-![](../../Pasted%20image%2020260422000904.png)
+![](../attachments/Pasted%20image%2020260422000904.png)
 
 ---
 
@@ -375,7 +375,7 @@ A **Load Balancer** does more than just distribute traffic; it acts as an intell
     
 - **Content Switching:** Also known as **Application-Centric Balancing**. It can route traffic based on the content of the request (e.g., sending video requests to a media server and image requests to a storage server). 📂
     
-![](../../Pasted%20image%2020260422001112.png)
+![](../attachments/Pasted%20image%2020260422001112.png)
 
 ---
 ### 🛠️ Availability Modes
@@ -546,15 +546,15 @@ Many organizations use a **Hybrid** approach to manage the transition.
 |**Primary Focus**|Network connectivity & performance|Security-driven access|
 |**Location**|Connects physical sites to the cloud|Cloud-native security for any user|
 |**Analogy**|The highway system for your data|The highway system + security checkpoints|
-![](../../Pasted%20image%2020260422175303.png)
+![](../attachments/Pasted%20image%2020260422175303.png)
 
-![](../../Pasted%20image%2020260422175645.png)
+![](../attachments/Pasted%20image%2020260422175645.png)
 
-![](../../Pasted%20image%2020260422175838.png)
+![](../attachments/Pasted%20image%2020260422175838.png)
 
-![](../../Pasted%20image%2020260422175926.png)
+![](../attachments/Pasted%20image%2020260422175926.png)
 
-![](../../Pasted%20image%2020260422180037.png)
+![](../attachments/Pasted%20image%2020260422180037.png)
 
 
 ---
@@ -687,9 +687,9 @@ A hash is like a **digital fingerprint**. It is a one-way function; you cannot r
     
 - **Authentication Policies:** Enforcing strong password policies and multi-factor authentication (MFA) to verify identity before granting access.
 
-![](../../Pasted%20image%2020260422182450.png)
+![](../attachments/Pasted%20image%2020260422182450.png)
 
-![](../../Pasted%20image%2020260422182721.png)
+![](../attachments/Pasted%20image%2020260422182721.png)
 
 ---
 
@@ -745,7 +745,7 @@ Not everything goes according to plan, and technology isn't always available. **
         
 - **Training:** These processes must be planned and practiced _before_ a problem happens so employees aren't lost during a crisis.
 
-![](../../Pasted%20image%2020260424033356.png)
+![](../attachments/Pasted%20image%2020260424033356.png)
 
 ---
 
@@ -844,7 +844,7 @@ Testing the technical filters is only half the battle; you must also test the us
 - **Documentation & Debrief:** Once an event (or a test) is over, the most important step is to document what happened and discuss it.
     
 - **Lessons Learned:** Identify what went well and what failed so the "Real Plan" can be updated before a true disaster occurs. 📑✅
-![](../../Pasted%20image%2020260424034826.png)
+![](../attachments/Pasted%20image%2020260424034826.png)
 
 ---
 
@@ -910,7 +910,7 @@ File system **Journaling** protects data against sudden power loss during a "wri
 
 - **Recovery:** If the power cuts mid-write, the system checks the journal upon reboot and can "replay" or repair the corrupted file. 🛠️
 
-![](../../Pasted%20image%2020260424035918.png)
+![](../attachments/Pasted%20image%2020260424035918.png)
 
 ---
 

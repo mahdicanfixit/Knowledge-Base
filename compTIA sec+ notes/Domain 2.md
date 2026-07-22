@@ -1334,9 +1334,9 @@ Export to Sheets
     
 - **For Worms:** **Patch Management & Firewalls.** If the "hole" in the OS is patched, the worm can't get in. If the firewall blocks the port, the worm can't see the computer.
 
-![](../../Pasted%20image%2020260417232458.png)
+![](../attachments/Pasted%20image%2020260417232458.png)
 
-![](../../Pasted%20image%2020260417232248.png)
+![](../attachments/Pasted%20image%2020260417232248.png)
 
 ---
 
@@ -1577,7 +1577,7 @@ This is the most common way modern DDoS attacks reach **Terabit** speeds.
 
 ---
 
-![](../../Pasted%20image%2020260418010503.png)![](../../Pasted%20image%2020260418010616.png)
+![](../attachments/Pasted%20image%2020260418010503.png)![](../attachments/Pasted%20image%2020260418010616.png)
 
 
 ---
@@ -1683,7 +1683,7 @@ If someone is jamming you, you can't stop it with software. You have to find the
     
 - **Attenuator:** Used to "turn down" the sensitivity as you get closer to the source so you can pinpoint the exact location.
 
-![](../../Pasted%20image%2020260418011740.png)
+![](../attachments/Pasted%20image%2020260418011740.png)
 
 ---
 
@@ -1779,7 +1779,7 @@ If someone is jamming you, you can't stop it with software. You have to find the
 - **Cookie Flags:** * **HttpOnly:** Prevents JavaScript (XSS) from reading the cookie.
 - **Secure:** Ensures the cookie is only sent over HTTPS.
 
-![](../../Pasted%20image%2020260418013034.png)
+![](../attachments/Pasted%20image%2020260418013034.png)
 
 ---
 
@@ -1868,7 +1868,7 @@ Since attackers use any opportunity, you need a multi-layered response:
     
 - **Defense:** **Anti-Forgery Tokens.** The website should require a unique, hidden "token" for every transaction that a malicious site wouldn't have access to.
 
-![](../../Pasted%20image%2020260418014458.png)
+![](../attachments/Pasted%20image%2020260418014458.png)
 
 ---
 
@@ -1917,7 +1917,7 @@ Since attackers use any opportunity, you need a multi-layered response:
     
 2. **For SSL Stripping:** Use **HSTS (HTTP Strict Transport Security).** This is a setting on the server that tells the browser: _"Never, ever communicate with me over plain HTTP. If someone tries to strip the S, block the connection."_
 
-![](../../Pasted%20image%2020260419211022.png)
+![](../attachments/Pasted%20image%2020260419211022.png)
 
 ---
 # 🔑 2.4 Password Storage & Hashing Attacks
@@ -1965,9 +1965,9 @@ Attackers have two main ways to "guess" a password:
     
 - **The Goal:** To avoid detection and lockouts while hoping that at least _one_ person in the company used a weak password.
 
-![](../../Pasted%20image%2020260419211356.png)
+![](../attachments/Pasted%20image%2020260419211356.png)
 
-![](../../Pasted%20image%2020260419211424.png)
+![](../attachments/Pasted%20image%2020260419211424.png)
 
 
 ---
@@ -2021,7 +2021,7 @@ Sometimes, the first time you know you've been hacked is when it becomes public.
     
 - **Service Downtime:** Sometimes an exploit goes wrong and crashes the server. The "Server is Down" alert might actually be a failed hack attempt.
 
-![](../../Pasted%20image%2020260419212233.png)
+![](../attachments/Pasted%20image%2020260419212233.png)
 
 ---
 

@@ -167,7 +167,7 @@
     
 - **Security Rule:** Never connect to unknown or unverified devices to prevent unauthorized data access or "Bluejacking."
 
-![](../../Pasted%20image%2020260427111149.png)
+![](../attachments/Pasted%20image%2020260427111149.png)
 
 
 ---
@@ -242,7 +242,7 @@ Managing a modern workforce requires balancing flexibility with strict security 
     
 - **Network Access Control (802.1X):** Implementing a **RADIUS** server where the **Supplicant** (Client) must be validated by the **Authentication Server** before the **Authenticator** (Switch/AP) opens the port.
 
-![](../../Pasted%20image%2020260427112355.png)
+![](../attachments/Pasted%20image%2020260427112355.png)
 
 ---
 
@@ -752,9 +752,9 @@ Applying security best practices is the "bare minimum" for protecting operating 
     
 - **Verification:** While scanners can gather a lot of information from both inside and outside the network, the data may not always be 100% accurate, requiring 👨‍💻 **manual verification**.
 
-![](../../Pasted%20image%2020260428081456.png)
+![](../attachments/Pasted%20image%2020260428081456.png)
 
-![](../../Pasted%20image%2020260428081746.png)
+![](../attachments/Pasted%20image%2020260428081746.png)
 
 ---
 
@@ -820,9 +820,9 @@ Modern security designs isolate 🌐 public-facing services and actively monitor
     
 - **The Balancing Act:** Finding the right balance between security rules and network performance can take significant ⏱️ time.
 
-![](../../Pasted%20image%2020260429082619.png)
+![](../attachments/Pasted%20image%2020260429082619.png)
 
-![](../../Pasted%20image%2020260429083008.png)
+![](../attachments/Pasted%20image%2020260429083008.png)
 
 ---
 
@@ -1034,11 +1034,11 @@ Domain owners use specific protocols to prove that an email is legitimate and ha
     
 - **Reporting:** Compliance reports are sent back to the email administrator so they can monitor how their domain is being used.
 
-![](../../Pasted%20image%2020260503195548.png)
+![](../attachments/Pasted%20image%2020260503195548.png)
 
-![](../../Pasted%20image%2020260503195704.png)
+![](../attachments/Pasted%20image%2020260503195704.png)
 
-![](../../Pasted%20image%2020260503195909.png)
+![](../attachments/Pasted%20image%2020260503195909.png)
 
 ---
 # 📂 4.5 Data Integrity & Loss Prevention
@@ -1238,15 +1238,15 @@ A common security feature used to restrict access during specific windows.
     
 - **Challenge:** Can be difficult to implement in **24-hour environments** where work happens at all times.
 
-![](../../Pasted%20image%2020260504142540.png)
+![](../attachments/Pasted%20image%2020260504142540.png)
 
-![](../../Pasted%20image%2020260504142724.png)
+![](../attachments/Pasted%20image%2020260504142724.png)
 
-![](../../Pasted%20image%2020260504142921.png)
+![](../attachments/Pasted%20image%2020260504142921.png)
 
-![](../../Pasted%20image%2020260504143025.png)
+![](../attachments/Pasted%20image%2020260504143025.png)
 
-![](../../Pasted%20image%2020260504143109.png)
+![](../attachments/Pasted%20image%2020260504143109.png)
 
 ---
 
@@ -1370,7 +1370,7 @@ Granting permanent administrative rights is a major security risk. **Just-In-Tim
     
 - **Password Vaulting:** Often used alongside JIT, where administrative accounts are stored in a secure vault and "checked out" only when needed.
 
-![](../../Pasted%20image%2020260504144850.png)
+![](../attachments/Pasted%20image%2020260504144850.png)
 
 
 ---
@@ -1707,21 +1707,21 @@ Data that describes other data (metadata) provides context that isn't always vis
     
 - **Dashboards:** Offer real-time summarized status information. Unlike long-term reports, dashboards are designed for instant visibility of the current security status and are highly customizable.
 
-![](../../Pasted%20image%2020260504155618.png)
+![](../attachments/Pasted%20image%2020260504155618.png)
 
-![](../../Pasted%20image%2020260504160226.png)
+![](../attachments/Pasted%20image%2020260504160226.png)
 
-![](../../Pasted%20image%2020260504160004.png)
+![](../attachments/Pasted%20image%2020260504160004.png)
 
-![](../../Pasted%20image%2020260504160110.png)
+![](../attachments/Pasted%20image%2020260504160110.png)
 
-![](../../Pasted%20image%2020260504160202.png)
+![](../attachments/Pasted%20image%2020260504160202.png)
 
-![](../../Pasted%20image%2020260504160254.png)
+![](../attachments/Pasted%20image%2020260504160254.png)
 
-![](../../Pasted%20image%2020260504160622.png)
+![](../attachments/Pasted%20image%2020260504160622.png)
 
-![](../../Pasted%20image%2020260504160736.png)
+![](../attachments/Pasted%20image%2020260504160736.png)
 
 ---
 

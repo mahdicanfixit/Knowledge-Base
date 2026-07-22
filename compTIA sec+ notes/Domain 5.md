@@ -79,7 +79,7 @@ Building security into the software from day one rather than "bolting it on" at 
     
 - **Frameworks:** Provide a structured path to ensure no steps are skipped.
 
-![](../../Pasted%20image%2020260505203130.png)
+![](../attachments/Pasted%20image%2020260505203130.png)
 
 ---
 

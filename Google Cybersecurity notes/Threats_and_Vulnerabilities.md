@@ -1,23 +1,25 @@
-# Threats, Vulnerabilities, and History
+# ⚠️ Threats, Vulnerabilities & Attack History
 
-## The Web Landscape
+> Common attack methods, notable incidents, and the risks they illustrate.
+
+## 🌍 The Web Landscape
 
 1.  **Surface Web:** Publicly accessible (News, Shopping).
 2.  **Deep Web:** Requires authorization (Corporate Intranets).
 3.  **Dark Web:** Requires special software (Tor); hub for illegal activity like data leaks.
 
-## Malware & Attacks
+## 🦠 Malware & Attacks
 
-### Ransomware
+### 🔒 Ransomware
 **Definition:** Malicious attack where actors encrypt data (Plaintext $\rightarrow$ Ciphertext) and demand payment for a decryption key.
 * **Impacts:** Financial loss, Identity theft, Reputation damage.
 
-### Social Engineering
+### 🎭 Social Engineering
 * **Definition:** Manipulating human error to gain access.
 * **Vishing:** Voice phishing (often exploiting VoIP or AI voice impersonation).
 * **Phishing:** Deceptive emails (e.g., the *LoveLetter* attack).
 
-## Historical Attacks (Timeline)
+## 🕰️ Historical Attacks (Timeline)
 
 * **1986: Brain Virus**
     * *Origin:* Created by Alvi brothers to track illegal software copies.
@@ -32,9 +34,9 @@
     * *Impact:* Stole records of 143 million people (40% of US population).
     * *Cost:* Equifax paid >$575 million in fines.
 
-## Network Attacks
+## 🌐 Network Attacks
 
-### Denial of Service (DoS)
+### 🌊 Denial of Service (DoS)
 Attacks designed to shut down a machine or network, making it inaccessible to its intended users.
 
 * **SYN Flood:** Exploits the TCP "Handshake".
@@ -44,7 +46,7 @@ Attacks designed to shut down a machine or network, making it inaccessible to it
 * **Ping of Death:** Sending a malformed packet larger than 64KB to crash the system.
 * **DDoS (Distributed DoS):** Using a botnet (multiple devices) to flood the target.
 
-### Spoofing & Interception
+### 🎭 Spoofing & Interception
 * **IP Spoofing:** Falsifying the Source IP address to mimic a trusted device.
     * *Smurf Attack:* A combination of Spoofing + DoS (flooding a victim by spoofing their IP to the network broadcast).
 * **Packet Sniffing:**
@@ -54,5 +56,7 @@ Attacks designed to shut down a machine or network, making it inaccessible to it
 * **Replay Attack:** Intercepting a valid data transmission and repeating it later to gain unauthorized access.
 
 ---
-*Back to [[Google Cybersecurity Knowledge Base]]*
---
+
+---
+
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*

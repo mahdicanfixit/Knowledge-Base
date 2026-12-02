@@ -1,6 +1,8 @@
-# Cryptography and Identity Access Management (IAM)
+# 🔐 Cryptography & Identity Access Management (IAM)
 
-## 1. Asset Security
+> Protecting information and controlling who can access it.
+
+## 🧾 1. Asset Security
 **Asset Classification:** Labeling assets based on sensitivity.
 1.  **Public:** No restrictions.
 2.  **Internal-Only:** Shared within the org, but not outside.
@@ -14,13 +16,23 @@
 
 ---
 
-## 2. Cryptography
+## 🔐 2. Cryptography
 The science of securing communication.
 
-### Encryption Types
+### 🔑 Encryption Types
 
 
-[Image of Symmetric vs Asymmetric encryption diagram]
+```mermaid
+flowchart LR
+    P[Plaintext] --> S[Symmetric encryption<br/>one shared key]
+    S --> C[Ciphertext]
+    C --> D[Symmetric decryption<br/>same shared key]
+    D --> R[Readable data]
+    P --> A[Asymmetric encryption<br/>recipient public key]
+    A --> AC[Ciphertext]
+    AC --> AD[Asymmetric decryption<br/>recipient private key]
+    AD --> R
+```
 
 * **Symmetric Encryption:** Uses **one shared key** to lock and unlock. Fast, but risky to share the key.
 * **Asymmetric Encryption (PKI):** Uses a **Key Pair**.
@@ -28,23 +40,23 @@ The science of securing communication.
     * **Private Key:** Only you have it. Used to *decrypt* (Unlock the box).
 * **Hashing:** One-way transformation (e.g., turning a password into `a3f9...`). Used to verify **Integrity**.
 
-### PKI (Public Key Infrastructure)
+### 🏗️ PKI (Public Key Infrastructure)
 A framework that manages digital keys and certificates to secure data exchange (like HTTPS).
 
 ---
 
-## 3. Identity & Access Management (IAM)
+## 👤 3. Identity & Access Management (IAM)
 **The AAA Framework:**
 1.  **Authentication:** Verifying who you are.
 2.  **Authorization:** Deciding what you can access.
 3.  **Accounting:** Tracking what you did (Logs).
 
-### Factors of Authentication
+### 🔎 Factors of Authentication
 * **Something you Know:** Password, Security Question.
 * **Something you Have:** Token, Smartphone (for OTP).
 * **Something you Are:** Biometrics (Fingerprint, Face ID).
 
-### Authentication Technologies
+### 🔐 Authentication Technologies
 * **MFA (Multi-Factor Authentication):** Using 2+ factors (e.g., Password + Fingerprint).
 * **SSO (Single Sign-On):** One login gives access to multiple apps.
 * **OAuth:** An open standard that lets apps share access tokens (e.g., "Log in with Google").
@@ -53,4 +65,8 @@ A framework that manages digital keys and certificates to secure data exchange (
     * **Session Hijacking:** Attackers stealing a valid Session ID to impersonate a user.
 
 ---
-*Back to [[Google Cybersecurity Knowledge Base]]*
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*
+
+---
+
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*

@@ -1,15 +1,17 @@
-### 🏛️ Course 4: System Administration & IT Infrastructure
+# 🏛️ Course 4: System Administration & IT Infrastructure
+
+> The services, systems, and routines that keep organizational technology running.
 
 _Managing the scale, reliability, and security of organizational technology._
 
-#### 🛠️ The SysAdmin Mindset
+## 🛠️ The SysAdmin Mindset
 
 - **Core Responsibilities:** Provisioning hardware, user lifecycle management, server maintenance, and enforcing security policies.
     
 - **The "Safety Net":** Designing backup strategies and disaster recovery plans to ensure 100% uptime.
     
 
-#### 🌐 Critical Infrastructure Services
+## 🌐 Critical Infrastructure Services
 
 - **Networking Essentials:** * **DHCP:** Managing IP address pools (Static vs. Dynamic).
     
@@ -20,7 +22,7 @@ _Managing the scale, reliability, and security of organizational technology._
 - **Email Protocols:** Understanding the flow of mail via **SMTP** (Send), and **POP3/IMAP** (Receive).
     
 
-#### 📁 Directory Services (Identity Management)
+## 📁 Directory Services (Identity Management)
 
 - **Active Directory (AD):** * Managing Users, Groups, and Organizational Units (OUs).
     
@@ -29,7 +31,7 @@ _Managing the scale, reliability, and security of organizational technology._
 - **LDAP:** Understanding the industry-standard protocol for accessing directory information.
     
 
-#### ☁️ Cloud & Virtualization
+## ☁️ Cloud & Virtualization
 
 - **Cloud Service Models:** * **IaaS:** Infrastructure (spinning up VMs in AWS/Azure).
     
@@ -40,7 +42,7 @@ _Managing the scale, reliability, and security of organizational technology._
 - **The Lab Environment:** Using Type-1 and Type-2 Hypervisors (**VMware/VirtualBox**) to build scalable testing environments.
     
 
-#### 💾 Data Integrity & Redundancy
+## 💾 Data Integrity & Redundancy
 
 - **RAID:** Implementing hardware redundancy to survive disk failures.
     
@@ -51,7 +53,7 @@ _Managing the scale, reliability, and security of organizational technology._
 
 ---
 
-### 📝 My Take on Infrastructure
+## 📝 My Take on Infrastructure
 
 - **Documentation is Life:** If you change a setting and don't write it down, you're setting a trap for your future self. I use Obsidian to make sure I never have to solve the same problem twice.
     

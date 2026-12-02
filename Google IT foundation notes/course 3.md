@@ -1,8 +1,10 @@
-### 🖥️ Course 3: Operating Systems & Power User
+# 🖥️ Course 3: Operating Systems & Power User Tools
+
+> Managing Windows and Linux systems through graphical tools and the command line.
 
 _A deep dive into managing Windows and Linux environments via GUI and CLI._
 
-#### ⌨️ Command Line Navigation (The Basics)
+## ⌨️ Command Line Navigation (The Basics)
 
 |Action|Windows (PowerShell/CMD)|Linux (Bash)|
 |---|---|---|
@@ -13,7 +15,7 @@ _A deep dive into managing Windows and Linux environments via GUI and CLI._
 |**Copy File**|`copy`|`cp`|
 |**Search/Filter**|`findstr`|`grep`|
 
-#### 🔐 Users, Groups & Permissions
+## 🔐 Users, Groups & Permissions
 
 - **Privilege Management:** Understanding the jump from Standard User to **Admin (Windows)** or **Root (Linux)**.
     
@@ -22,14 +24,14 @@ _A deep dive into managing Windows and Linux environments via GUI and CLI._
 - **Linux Permissions:** Mastering `chmod` (e.g., `755` for scripts) and `chown` for ownership. Using `sudo` for administrative execution.
     
 
-#### 📦 Software & Package Management
+## 📦 Software & Package Management
 
 - **Windows:** Installing via `.exe`/`.msi` or using `winget` for CLI-based installs.
     
 - **Linux:** Managing the software lifecycle with `apt` (update, upgrade, install, remove) and managing third-party repositories.
     
 
-#### 📂 Filesystems & Storage
+## 📂 Filesystems & Storage
 
 - **Structure:** Windows (**NTFS/FAT32**) vs. Linux (**ext4/BTRFS**).
     
@@ -38,7 +40,7 @@ _A deep dive into managing Windows and Linux environments via GUI and CLI._
 - **Space Analysis:** Using `df -h` (Disk Free) and `du -sh` (Disk Usage) to find storage hogs.
     
 
-#### ⚙️ Process & System Monitoring
+## ⚙️ Process & System Monitoring
 
 - **Monitoring:** Using **Task Manager/Resource Monitor** (Win) and `top`/`htop` (Linux) to identify resource spikes.
     
@@ -47,7 +49,7 @@ _A deep dive into managing Windows and Linux environments via GUI and CLI._
 - **Troubleshooting Logs:** Analyzing the **Windows Event Viewer** and navigating `/var/log` (e.g., `auth.log`, `syslog`) in Linux.
     
 
-#### 🌐 Remote Access & Virtualization
+## 🌐 Remote Access & Virtualization
 
 - **Secure Shell (SSH):** Remote CLI management for Linux servers.
     
@@ -58,7 +60,7 @@ _A deep dive into managing Windows and Linux environments via GUI and CLI._
 
 ---
 
-### 💡 Mahdi's Hands-On Tips
+## 💡 Mahdi's Hands-On Tips
 
 - **Pipes (`|`):** My favorite way to work—taking the output of one command and shoving it into another (like `cat log.txt | grep "Error"`).
     

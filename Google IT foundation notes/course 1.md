@@ -1,8 +1,10 @@
-### 🧱 Course 1: Technical Support Fundamentals
+# 🧱 Course 1: Technical Support Fundamentals
+
+> The building blocks of IT: computing history, hardware, operating systems, and troubleshooting.
 
 _The building blocks of IT: History, hardware, and the art of troubleshooting._
 
-#### 🕰️ The Evolution of Computing
+## 🕰️ The Evolution of Computing
 
 - **The Journey:** From Babbage and Ada Lovelace (the first programmer) to vacuum tubes, transistors, and integrated circuits.
     
@@ -11,7 +13,7 @@ _The building blocks of IT: History, hardware, and the art of troubleshooting._
 - **Binary & Logic:** How computers "think" using **0s and 1s**, and how logic gates (**AND, OR, NOT**) process information at the CPU level.
     
 
-#### 🖥️ Hardware: Under the Hood
+## 🖥️ Hardware: Under the Hood
 
 - **The "Brain" (CPU):** Executing instructions and handling calculations.
     
@@ -24,7 +26,7 @@ _The building blocks of IT: History, hardware, and the art of troubleshooting._
 - **The "Heart" (PSU):** Providing stable power to the system.
     
 
-#### 💿 Operating Systems & Software
+## 💿 Operating Systems & Software
 
 - **The Boot Process:** From **BIOS/UEFI** (Hardware Check) → **Kernel** (The Core) → **Full OS Boot**.
     
@@ -33,7 +35,7 @@ _The building blocks of IT: History, hardware, and the art of troubleshooting._
 - **The Interface:** Navigating via **GUI** (Visual) or **CLI** (Terminal/Command Line).
     
 
-#### 🛠️ Professional Troubleshooting (The 6 Steps)
+## 🛠️ Professional Troubleshooting (The 6 Steps)
 
 This is the "Bread and Butter" of a Support Professional:
 
@@ -52,7 +54,7 @@ This is the "Bread and Butter" of a Support Professional:
 
 ---
 
-### 📝 My Hardware Perspective
+## 📝 My Hardware Perspective
 
 - **PC Building:** Since I've built my own systems, I find the hardware section the most intuitive. Knowing how a CPU and RAM physically interact makes it much easier to troubleshoot a "No POST" (Power On Self Test) issue.
     

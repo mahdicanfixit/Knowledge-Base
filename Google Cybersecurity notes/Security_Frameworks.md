@@ -1,8 +1,10 @@
-# Security Frameworks & Standards
+# 🏛️ Security Frameworks & Standards
 
-## NIST Standards
+> A quick reference to common frameworks, professional domains, and compliance.
 
-### NIST Cybersecurity Framework (CSF)
+## 🏛️ NIST Standards
+
+### 🛡️ NIST Cybersecurity Framework (CSF)
 
 **Goal:** Manage organizational security culture.
 1.  **Govern:** Establish strategy and policy.
@@ -12,13 +14,13 @@
 5.  **Respond:** Containment and analysis.
 6.  **Recover:** Restoration of capabilities.
 
-### NIST Risk Management Framework (RMF)
+### 📋 NIST Risk Management Framework (RMF)
 **Goal:** A 7-step life cycle for federal systems.
 *Steps:* Prepare $\rightarrow$ Categorize $\rightarrow$ Select $\rightarrow$ Implement $\rightarrow$ Assess $\rightarrow$ Authorize $\rightarrow$ Monitor.
 
 ---
 
-## CISSP Security Domains
+## 🧠 CISSP Security Domains
 The 8 domains defined by the (ISC)² for comprehensive security professionals.
 
 
@@ -33,17 +35,21 @@ The 8 domains defined by the (ISC)² for comprehensive security professionals.
 
 ---
 
-## Compliance & Best Practices
+## ✅ Compliance & Best Practices
 
-### OWASP Principles
+### 💻 OWASP Principles
 For Web Application Security:
 * Minimize attack surface.
 * Principle of Least Privilege.
 * Defense in Depth.
 
-### Regulatory Bodies
+### ⚖️ Regulatory Bodies
 * **GDPR (EU):** Protects EU citizens' privacy. Breaches reported in 72h.
 * **PCI DSS:** Standards for handling credit card information.
 
 ---
-*Back to [[Google Cybersecurity Knowledge Base]]*
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*
+
+---
+
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*

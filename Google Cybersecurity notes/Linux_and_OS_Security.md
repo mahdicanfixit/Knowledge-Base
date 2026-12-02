@@ -1,25 +1,25 @@
+# 🐧 Linux & Operating System Security
 
-*Back to [[Google Cybersecurity Knowledge Base]]*
-# Linux & Operating System Security
+> Core operating system concepts, Linux commands, and permission management.
 
-## 1. Hardware & Boot Process
+## 🖥️ 1. Hardware & Boot Process
 * **Hardware:** The physical components.
 * **Booting:** The startup process.
     * **BIOS:** Basic Input/Output System (Older chip). Vulnerable to malware as antivirus often skips it.
     * **UEFI:** Unified Extensible Firmware Interface (Newer, more secure replacement since ~2007).
 
-## 2. Linux Architecture
+## 🐧 2. Linux Architecture
 
 * **Kernel:** The core of the OS. Manages memory and CPU processes.
 * **Shell:** The command-line interpreter (e.g., **Bash**). It translates your text commands into machine language.
 * **FHS (Filesystem Hierarchy Standard):** The structure of folders (directories) in Linux.
     * **Root (`/`):** The highest-level directory.
 
-### Distributions (Distros)
+### 📦 Distributions (Distros)
 * **Debian Family:** Includes **Ubuntu** and **Kali Linux**.
 * **Red Hat Family:** Includes CentOS and Fedora.
 
-### Kali Linux & Security Tools
+### 🧰 Kali Linux & Security Tools
 A specialized distribution for **Penetration Testing** (simulating attacks to find flaws) and **Digital Forensics**.
 * **Metasploit:** Framework for exploiting vulnerabilities.
 * **Burp Suite:** Web application security testing.
@@ -29,9 +29,9 @@ A specialized distribution for **Penetration Testing** (simulating attacks to fi
 
 ---
 
-## 3. The Linux Command Line (CLI)
+## 🐧 3. The Linux Command Line (CLI)
 
-### Navigation & File Management
+### 📂 Navigation & File Management
 | Command | Description | Example |
 | :--- | :--- | :--- |
 | `pwd` | **P**rint **W**orking **D**irectory. Shows where you are. | `pwd` |
@@ -44,7 +44,7 @@ A specialized distribution for **Penetration Testing** (simulating attacks to fi
 | `rm` | **R**e**m**ove (delete) a file. | `rm junk.txt` |
 | `cat` | View file content. | `cat passwords.txt` |
 
-### Search & Manipulation
+### 🔎 Search & Manipulation
 | Command | Description | Example |
 | :--- | :--- | :--- |
 | `grep` | Search for a specific text string inside a file. | `grep "error" log.txt` |
@@ -54,14 +54,14 @@ A specialized distribution for **Penetration Testing** (simulating attacks to fi
 
 ---
 
-## 4. Permissions & Users
+## 🔐 4. Permissions & Users
 
-### User Management
+### 👥 User Management
 * **Root:** The "Superuser" or Administrator. High risk if compromised.
 * **Sudo:** "SuperUser DO". Temporarily grants root permissions.
     * *Best Practice:* Log in as a normal user, use `sudo` only when needed.
 
-### File Permissions (chmod)
+### 🔹 File Permissions (chmod)
 Permissions are assigned to **U**ser (Owner), **G**roup, and **O**thers.
 * **R (Read):** Can view contents.
 * **W (Write):** Can modify contents.
@@ -70,3 +70,7 @@ Permissions are assigned to **U**ser (Owner), **G**roup, and **O**thers.
 **Command:** `chmod` (Change Mode)
 * Syntax: `chmod [Who][+/-][Permission] [File]`
 * *Example:* `chmod g-w file.txt` (Remove **w**rite permission from the **g**roup).
+
+---
+
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*

@@ -1,8 +1,10 @@
-### 🌐 Course 2: Bits & Bytes of Computer Networking
+# 🌐 Course 2: Bits & Bytes of Computer Networking
+
+> Following data across a network, from physical signals to the applications people use.
 
 _Building the foundation for Network+ and understanding the "Plumbing" of the Internet._
 
-#### 🏗️ The TCP/IP 5-Layer Model
+## 🏗️ The TCP/IP 5-Layer Model
 
 _Understanding the flow from physical pulses to application data._
 
@@ -23,7 +25,7 @@ _Understanding the flow from physical pulses to application data._
 - **L5 - Application:** The human interface. Protocols like HTTP, DNS, and DHCP.
     
 
-#### 🔢 Addressing & Subnetting
+## 🔢 Addressing & Subnetting
 
 - **IPv4:** Dotted decimal format. Understanding how **Subnet Masks** define the size of a network.
     
@@ -32,7 +34,7 @@ _Understanding the flow from physical pulses to application data._
 - **IPv6:** The future—moving from 32-bit to 128-bit addresses to handle the billions of new devices.
     
 
-#### 🛠️ Port & Protocol Cheat Sheet
+## 🛠️ Port & Protocol Cheat Sheet
 
 _Crucial for both IT Support and Security analysis._
 
@@ -47,7 +49,7 @@ _Crucial for both IT Support and Security analysis._
 - **DHCP (67/68):** Automatic IP assignment.
     
 
-#### 🔍 Diagnostic Toolkit
+## 🔍 Diagnostic Toolkit
 
 - `ping`: Testing basic connectivity via ICMP.
     
@@ -57,7 +59,7 @@ _Crucial for both IT Support and Security analysis._
 
 ---
 
-### 📝 My Personal "Net" Notes
+## 📝 My Personal "Net" Notes
 
 - **Networking is deep:** This was the toughest module for me to wrap my head around. I spent extra time in **Packet Tracer** just to see the 3-way handshake happen in real-time.
     

@@ -1,14 +1,13 @@
+# 🗄️ SQL & Database Security
 
-*Back to [[Google Cybersecurity Knowledge Base]]*
+> Relational database basics, query structure, and table relationships.
 
-# SQL & Database Security
-
-## 1. Database Concepts
+## 🗄️ 1. Database Concepts
 * **Database vs. Spreadsheet:** Spreadsheets are for individuals; Databases are for massive, simultaneous access.
 * **Relational Database:** Stores data in tables that are linked together.
 * **SQL (Structured Query Language):** The programming language used to talk to the database.
 
-### Table Structure
+### 🧱 Table Structure
 * **Field/Column:** The category of data (e.g., `employee_id`, `username`).
 * **Record/Row:** A single entry (e.g., `1001`, `jsmith`).
 * **Primary Key:** A unique ID for every row (Cannot be empty/null).
@@ -16,7 +15,7 @@
 
 ---
 
-## 2. SQL Syntax Cheat Sheet
+## 🗄️ 2. SQL Syntax Cheat Sheet
 
 | **Join Type**       | **Description**                                                           |
 | ------------------- | ------------------------------------------------------------------------- |
@@ -24,10 +23,12 @@
 | **LEFT JOIN**       | Returns _all_ rows from the Left table, and matching rows from the Right. |
 | **RIGHT JOIN**      | Returns _all_ rows from the Right table, and matching rows from the Left. |
 | **FULL OUTER JOIN** | Returns _all_ rows from both tables, regardless of match.                 |
-|                     |                                                                           |
-|                     |                                                                           |
-### Basic Query
+### ⌨️ Basic Query
 The standard structure of a request:
 ```sql
 SELECT column_name
 FROM table_name;
+
+---
+
+*[← Cybersecurity index](<Google Cybersecurity Knowledge Base.md>)*

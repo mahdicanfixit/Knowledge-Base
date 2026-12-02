@@ -56,9 +56,7 @@ When the prevention fails (Malware execution, DDoS, Data Theft), the IR team ste
     1. **Preparation** -> 2. **Detection & Analysis** -> 3. **Containment, Eradication, & Recovery** -> 4. **Post-Incident Activity** (Lessons Learned).
         
 
-![NIST incident response lifecycle, AI generated](https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT7pnEUpWAYZZjn9Ousr0NcygGwDC10U__jeEg8duYuVlso2mS4nlpoEsBNDnsgrLHffOdY5m30986n5j8AQuaDRmdhoK4EWJV_uKFyKayI0swPzgM)
 
-vaeenma
 
 ### 4. Change Management
 
@@ -170,9 +168,7 @@ Once you know the risk, what do you do with it?
 - **Avoid:** Stop the activity altogether (e.g., closing a risky branch office). 🚫
     
 
-![Risk Management Framework, AI generated](https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQcE5wzFCingYsCX8bLXeGF1o3MQ66z2AEBeNfX4yw2nu1-M8qU95YmCjpCxlpaOAQC-FteOMsAYwlFIjTMLQYN3gXEYjxMaDcMd4je2DjOiZFrXpo)
 
-vaeenma
 
 **3. Assessment Types 🔍**
 
@@ -393,11 +389,8 @@ Impact and likelihood can be measured in two distinct ways:
 
 Understanding an organization's "comfort level" with risk is vital for decision-making.
 
-![risk appetite and risk tolerance diagram, AI generated](https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcT1k-GpeSHT6_Mg4WShyrzy46YrP-GY57equeU6OyD2MeFfhuyNPiYQAt2r9GD6LyV0j2DqX1V3dpll8LSetfFCg8kHcqcPdDZf7cEb1YV6-S3id0E)
 
-Piscine
 
-Explore
 
 - **Risk Appetite:** A broad description of the amount of risk an organization is willing to accept _before_ taking action. ⚖️
     
@@ -601,11 +594,8 @@ The supply chain involves all organizations, people, and resources required to m
 
 ## 🔍 Due Diligence & Monitoring
 
-![vendor risk management lifecycle, AI generated](https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTnrGXReMDbOe_al8M1OYJM-dbcxEXPRM2JdWDdtzCYxR-iii49F4NYbaPiAFb7wyc5HwDDGSgFrWH1HuP0_ZuBG3yH8AraaU4Jk6PGeN4s_sZrSB4)
 
-Shutterstock
 
-Explore
 
 ### Due Diligence
 
@@ -776,9 +766,7 @@ The GDPR is a landmark European Union regulation that defines data protection an
 - **The Data Subject:** Defined as any identified or identifiable natural person; essentially, you are the data subject of your own information.
     
 
-![GDPR data subject rights, AI generated](https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQY2-3ehsGh7jqzSas-EPSITVZrNo3nzTLUcsjtp8K0_1AKICCHFhdLhHHjmyZMbjpfG_7Zv62KThrS6v-DoULuHPjwfeqPVYYK0VFahyB_88a07hA)
 
-Good_Stock
 
 ---
 
